@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amssh4.github.io/sitemap.xml
+Sitemap: https://amssh4.github.io/mdw-store/sitemap.xml
+Sitemap: https://amssh4.github.io/genz-solutions/sitemap.xml
+Sitemap: https://amssh4.github.io/planner/sitemap.xml
